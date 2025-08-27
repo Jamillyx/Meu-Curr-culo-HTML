@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Currículo - Jamilly Moura Farias</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: #f4f4f4;
+        }
+
+        .cv {
+            display: grid;
+            grid-template-columns: 35% 65%;
+            max-width: 1000px;
+            margin: 20px auto;
+            background: rgb(232, 231, 231);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .left {
+            background: #5B6B4A;
+            color: white;
+        }
+        
+        /* Novo contêiner para a imagem que remove o espaçamento */
+        .left-image-container {
+            width: 100%;
+            height: auto;
+            /* Garante que o contêiner não tenha bordas */
+            padding: 0; 
+            margin: 0;
+        }
+
+        /* Estilos da imagem agora dentro do novo contêiner */
+        .left-image-container img {
+            width: 100%;
+            height: auto;
+            clip-path: ellipse(100% 80% at 50% 20%);
+            object-fit: cover;
+            /* remove a margem para a imagem */
+            margin: 0;
+            display: block; /* remove o espaço extra abaixo da imagem */
+        }
+
+        /* Novo estilo para o conteúdo da coluna esquerda */
+        .left-content {
+            padding: 20px;
+            margin-top: -20px; /* Compensa o espaço que o padding superior do .left original ocupava */
+        }
+        
+        .left h3 {
+            border-bottom: 5px solid rgb(232, 231, 231);
+            padding-bottom: 5px;
+            margin-top: 20px;
+            font-size: 25px;
+        }
+
+        .left ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-style: 14px;
+        }
+
+        .left ul li {
+            margin: 6px 0;
+            display: flex;
+            align-items: center;
+
+        }
+
+        .right {
+            padding: 20px;
+        }
+
+        .right h1 {
+            margin: 0;
+            color: #333;
+            font-size: 40px;
+        }
+
+        .title {
+            color: #5B6B4A;
+            font-style: 600;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .section {
+            margin-top: 20px;
+        }
+
+        .section h2 {
+            color: #5B6B4A;
+            font-size: 25px;
+            border-bottom: 5px solid #5B6B4A;
+            margin-bottom: 8px;
+        }
+
+        .job {
+            margin-bottom: 12px;
+            font-size: 16px;
+        }
+
+        .job strong {
+            color: #333;
+            font-size: 18px;
+            display: block;
+            margin-bottom: 2px;
+
+        }
+
+        .muted {
+            color: #303030;
+            font-size: 16px;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="cv">
+        <div class="left">
+            <div class="left-image-container">
+                <img src="assets/photo.jpg" alt="Foto Jamilly">
+            </div>
+
+            <div class="left-content">
+                <h3>Contato</h3>
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-phone" style="color:#ffffff; margin-right:6px;"></i>
+                        (34) 98864-6013
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope" style="color:#ffffff; margin-right:6px; align-items: center;"></i>
+                        jamilly.farias@estudante.iftm.edu.br
+                    </li>
+                    <li>
+                        <i class="fa-brands fa-github" style="color:#ffffff; margin-right:6px;"></i>
+                        <a href="https://github.com/jamillyx" style="color:white;">GitHub</a>
+                    </li>
+                    <li>
+                        <i class="fa-brands fa-linkedin" style="color:#ffffff; margin-right:6px;"></i>
+                        <a href="https://www.linkedin.com/in/jamillymourafarias" style="color:white;">LinkedIn</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-globe" style="color:#ffffff; margin-right:6px;"></i>
+                        <a href="https://lattes.cnpq.br/8614498196802462" style="color:white;">Lattes</a>
+                    </li>
+                </ul>
+
+
+                <h3>Habilidades Técnicas</h3>
+                <ul>
+                    <strong>Linguagens:</strong> <br>Python, Java, JavaScript, HTML, CSS, SQL<br>
+                    <strong>Frameworks:</strong> <br>Spring Boot, Node.js, React, Angular<br>
+                    <strong>Ferramentas:</strong> <br>Git, Linux, Docker, Metodologias Ágeis<br>
+                    <strong>Interpessoais:</strong> <br>Comunicação, liderança, Trabalho em equipe, Proatividade<br>
+                </ul>
+
+                <h3>Idiomas</h3>
+                <ul>
+                    <li>Inglês – Intermediário</li>
+                    <li>Espanhol – Básico</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="right">
+            <h1>Jamilly Moura Farias</h1>
+            <div class="title">Engenharia de Computação</div>
+
+            <div class="section">
+                <h2>Perfil Profissional</h2>
+                <p class="muted">
+                    Estudante do 8º período de Engenharia de Computação no IFTM, apaixonada por tecnologia e inovação.
+                    Durante a graduaçao fiz uma Iniciação Científica com uso de IA, desenvolvi projetos com aplicação
+                    web e banco de dados e também voltados para automação,
+                    além de sólida vivência em pesquisa acadêmica e projetos colaborativos.
+                    Desenvolvi competências técnicas em linguagens e frameworks modernos,
+                    e fortaleci habilidades interpessoais como liderança, comunicação e proatividade.
+                    Busco oportunidades para evoluir como Profissional e fazer parte de soluções com impacto real.
+                </p>
+            </div>
+
+            <div class="section">
+                <h2>Experiência</h2>
+                <div class="job">
+                    <strong 18xp>Jovem Aprendiz – Caixa Econômica Federal</strong>
+                    <span class="muted">jul 2019 – dez 2020</span><br>
+                    Apoio administrativo, atendimento ao público e suporte em rotinas bancárias.
+                </div>
+                <div class="job">
+                    <strong>Iniciação Científica – Inteligência Artificial (IFTM)</strong>
+                    <span class="muted">2023</span><br>
+                    Pesquisa aplicada em IA, desenvolvimento de protótipos e análise de resultados para geração de lista
+                    de frequência por reconhecimento facial.
+                </div>
+                <div class="job">
+                    <strong>Programa PET TEC – IFTM</strong>
+                    <span class="muted">2023 – 2024</span><br>
+                    Projetos acadêmicos, mentoria e minicursos a ingressantes e organização de eventos.
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Formação Acadêmica</h2>
+                <div class="job">
+                    <strong>Engenharia de Computação</strong> – IFTM (2022 – 2026)</strong><br>
+                    <strong>Ensino Médio</strong> – Escola Estadual Professor Chaves (2021)</strong>
+                </div>
+
+            </div>
+
+            <div class="section">
+                <h2>Eventos & Competições</h2>
+                <ul>
+                    <li>CSBC – 2024</li>
+                    <li>BRACIS – 2023</li>
+                    <li>DevFest Cerrado – 2023</li>
+                    <li>Maratona Mineira de Programação – 2023</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    
+
+</body>
+
+</html>
